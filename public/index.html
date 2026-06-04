@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>种花开花时间计算器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <h1>种花开花时间计算器</h1>
+        <p class="now">当前日期时间：<strong id="currentDateTime"></strong></p>
+
+        <div class="panel">
+            <label for="bloomHours">现在种下后，多久开花</label>
+            <div class="row">
+                <input type="number" id="bloomHours" placeholder="小时" min="0">
+                <input type="number" id="bloomMinutes" placeholder="分钟" min="0" max="59">
+                <button id="calculateBloom">计算开花时间</button>
+            </div>
+            <div id="bloomResult" class="result"></div>
+        </div>
+
+        <h2>彩虹日反推</h2>
+        <div class="panel">
+            <label for="rainbowDate">输入彩虹日日期（整天）</label>
+            <div class="row">
+                <input type="date" id="rainbowDate">
+                <button id="calculateRainbow">计算现在该种什么开花时长</button>
+            </div>
+            <div id="rainbowResult" class="result"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
